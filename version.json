@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 6,
-  "latestVersionName": "1.3.0",
+  "latestVersionCode": 5,
+  "latestVersionName": "v1.4.0",
   "downloadUrl": "https://github.com/Zakariye12341/cutflow-updates/releases/download/v1.3.0/app-release.apk",
   "releaseNotes": "In-App Real Progress Bar Downloader, Green Checkmark Animation, iyo forceUpdate oo la xalliyay!",
   "forceUpdate": false
