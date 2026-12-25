@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 7,
   "latestVersionName": "1.6.0",
-  "apkUrl": "https://github.com/Zakariye12341/cutflow-updates/releases/download/v1.6.0/app-release.apk",
+  "downloadUrl": "https://github.com/Zakariye12341/cutflow-updates/releases/download/v1.6.0/app-release.apk",
   "releaseNotes": "CUSUB: Tab-ka Full Editor (Timeline, Transitions, Effects, SFX, BGM) oo leh AI Agent Online/Offline ah, Doc Studio xor ah (1-1), iyo muuqaal Af-Soomaali ah oo offline ku jira Settings-ka.",
   "forceUpdate": true
 }
