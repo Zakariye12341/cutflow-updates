@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 8,
-  "latestVersionName": "1.6.1",
-  "downloadUrl": "https://github.com/Zakariye12341/cutflow-updates/releases/download/v1.6.1/app-release.apk",
-  "releaseNotes": "HAGAAJIN: Waxaan xallinay export-ka Full Editor (Online/Offline -> Movies/CutFlow) iyo habka update-ka gudaha app-ka.",
-  "forceUpdate": false
+  "latestVersionCode": 9,
+  "latestVersionName": "1.7.0",
+  "downloadUrl": "https://github.com/Zakariye12341/cutflow-updates/releases/download/v1.7.0/app-release.apk",
+  "releaseNotes": "CUSUB: Maamulka iyo ammaanka liisanka oo la casriyeeyey (v1.7.0).",
+  "forceUpdate": true
 }
